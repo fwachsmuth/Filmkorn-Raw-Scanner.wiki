@@ -34,3 +34,5 @@ Make sure to `sudo apt-get install` the following packages on your Raspi:
 - `lsyncd`: `sudo apt-get install lsyncd`
 - type `mkdir ~/raw-intermediates` to have a destination for our scanned raw image data (not readable yet by common software, hence "intermediates")
 - `git clone https://github.com/fwachsmuth/Filmkorn-Raw-Scanner.git` in ~ to get the latest bits on our Raspi.
+
+- Add `lsyncd /home/pi/Filmkorn-Raw-Scanner/raspi/lsyncd.conf` to `/etc/rc.local`
