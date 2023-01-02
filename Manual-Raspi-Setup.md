@@ -38,3 +38,5 @@ Make sure to `sudo apt-get install` the following packages on your Raspi:
 - Add `su pi -c 'lsyncd /home/pi/Filmkorn-Raw-Scanner/raspi/lsyncd.conf'` to `/etc/rc.local`
 - Add `tmpfs /mnt/ramdisk tmpfs nodev,nosuid,size=1G 0 0` to /etc/fstab, `mount -a` or reboot
 
+
+
