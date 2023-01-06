@@ -17,7 +17,9 @@ First of all, make sure to run Raspberry Pi OS 10 "Buster", not the more recent 
   - Set the hostname to `filmkorn-scanner.local`. We kinda depend on this hostname.
 - Now write the image. When done, insert the microSD card into your Raspi (without powering it up yet)
 - Connect the Raspi to your local Network via wired Ethernet. If you don't have wired Ethernet, connect it to your Mac's Ethernet Jack, and enable "Internet Sharing" under "System Settings -> General -> Sharing" to share your Mac's Wifi with computers connected to its Ethernet port (Click on the little "i" to configure it like this). 
-- Connect the Raspi HQ Cam as described in its manual. Also, connect a monitor and a keyboard to the Raspi to finish the setup. Now give the Raspi power and see it power up. This might cause a few reboots and take a while, eventually you will a sunset picture and be asked to finish the setup: 
+- Connect the Raspi HQ Cam as described in its manual. 
+
+Also, connect a monitor and a keyboard to the Raspi to finish the setup. Now give the Raspi power and see it power up. This might cause a few reboots and take a while, eventually you will a sunset picture and be asked to finish the setup: 
   - Set Country/Language/Timezone as needed
   - Change the default password `raspberry` to something else that you can remember. You should diable password ssh later once your keys are deployed
   - When prompted to select a Wifi, skip
