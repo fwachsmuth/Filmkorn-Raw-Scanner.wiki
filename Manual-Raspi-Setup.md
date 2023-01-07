@@ -43,7 +43,6 @@ Make sure to `sudo apt-get install` the following packages on your Raspi:
 - `sudo rpi-update 0642816ed05d31fb37fc8fbbba9e1774b475113f` worked to downgrade to Kernel 5.4.79-v7l+ — newer ones do not set EXIF field `As Shot Neutral 1 1 1` properly (or, more detailed, `strings jpeg+raw.jpg | grep gain` returns `...gain_r=1.000 gain_b=1.000...` where these should be floats > 1.
 
 - add `dtoverlay=disable-wifi` and `dtoverlay=disable-bt` to `/boot/config.txt`
-- disable "wait for network on boot" in raspiconfig
 
 ```
 tmpfs /mnt/ramdisk tmpfs nodev,nosuid,size=1G 0 0
