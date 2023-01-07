@@ -44,3 +44,10 @@ Make sure to `sudo apt-get install` the following packages on your Raspi:
 
 - add `dtoverlay=disable-wifi` and `dtoverlay=disable-bt` to `/boot/config.txt`
 - disable "wait for network on boot" in raspiconfig
+
+```
+tmpfs /mnt/ramdisk tmpfs nodev,nosuid,size=1G 0 0
+tmpfs /tmp tmpfs defaults,noatime,nodiratime,size=32M 0 0
+tmpfs /var/tmp tmpfs defaults,noatime,nodiratime,size=128M 0 0
+tmpfs /var/log tmpfs defaults,noatime,nodiratime,size=32M 0 0
+```
