@@ -54,4 +54,4 @@ tmpfs /var/tmp tmpfs defaults,noatime,nodiratime,size=128M 0 0
 tmpfs /var/log tmpfs defaults,noatime,nodiratime,size=32M 0 0
 ```
 
-`/opt/vc/bin/tvservice -o; /opt/vc/bin/tvservice -p` to `/etc/rc.local` to clear screen
+`/opt/vc/bin/tvservice -o; /opt/vc/bin/tvservice -p` to `/etc/rc.local` to clear screen (doesn't work as needed)
