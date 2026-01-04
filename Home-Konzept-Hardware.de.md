@@ -1,1 +1,11 @@
 # Hardware
+
+Zum Abtasten wird der sehr populäre Sony 1/2.3″ CMOS-Sensor IMX477 aus der *Exmor RS* Familie verwendet. Er ist sehr rauscharm und hat mit ca. 11 mm annähernd die gleiche Bilddiagonale wie ein Super 8 Film. Als „Raspberry Pi High Quality Camera“ kostet dieser Sensor zudem nur knapp 60€. Ein passender Raspberry Pi Mini-Computer macht den Sensor zusammen mit einem Vergrößerungsobjektiv zur maßgeschneidert steuerbaren Abtasteinheit und Datenpumpe.
+
+Für den Filmtransport wird einfach ein solider, guter Projektor verwendet. Der transportiert Film nämlich besser, präziser und schonender als alles Selbstgebaute. Es wird auch kein Schrittmotor verbaut, denn ein Projektor hat in der Regel bereits einen kräftigen und geeigneten Motor.
+
+Es wurde viel Wert auf Flexibilität und idealen Betrieb verschiedener möglicher Lichtquellen gelegt. Ich verwende zur Zeit eine 9 Watt LED mit CRI 98, die über einen zur Ulbrichtkugel umgebauten Tischtennisball ideal diffuses Licht erzeugt, um Kratzer, Staub und Laufstreifen verschwinden zu lassen.
+
+Die Kamera braucht ca. 0,45 Sekunden pro Einzelbild, und ein Einzelbild ist knapp 20 MB groß, es entstehen also jede Sekunde gut 40 MB an rohen Bilddaten. Der Scanner schickt diese erheblichen Datenmengen (ca. 75 GB pro 15 m Super 8-Film) idealerweise über das LAN direkt zu einem „richtigen“ Computer, wo sie „live“, also schon während des Scannens, in ein CinemaDNG-Projekt gewandelt werden. Dieses kann direkt und ohne weitere Konvertierungen in z.B. Davinci Resolve geöffnet werden. Ein Scannen direkt auf eine Festplatte oder SSD (ohne Computer) ist aber ebenfalls möglich. Die Wandlung in lesbares CinemaDNG erfolgt dann in einem separaten Schritt.
+
+Bindeglied zwischen dem Benutzer, dem Kamera-Modul, dem Projektor, der Lichtquelle, ggf. einem Kontrollmonitor und dem empfangenden Computer ist eine eigens entwickelte Controller-Platine nebst Software. Auch diese ist frei erhältlich und kann und soll beliebig erweitert, verbessert und verändert werden. Eine fertig bestückte, programmierte und einsatzbereite Controller-Platine biete ich als Kleinserie für interessierte an.

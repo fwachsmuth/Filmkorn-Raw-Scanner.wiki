@@ -1,55 +1,55 @@
 ### 🌍 Language
-- [[Home|Deutsch]]
+- [[Home.de|Deutsch]]
 - [[Home.en|English]]
 
 ---
 
 ### 🏠 Start
-- [[Home|Übersicht]]
+- [[Home.de|Übersicht]]
 
 ---
 
 ### 🎯 Ziel & Einordnung
-- [[Goal|Ziel]]
-- [[Beispiele|Beispiele]]
+- [[Home-Zielvorgabe.de|Zielvorgabe]]
+- [[Home-Beispiele.de|Beispiele]]
 
 ---
 
 ### 🧠 Konzept
-- [[Konzept|Konzept]]
-- [[Konzept-Hardware|Hardware]]
+- [[Home-Konzept.de|Konzept]]
+- [[Home-Konzept-Hardware.de|Hardware]]
 
 ---
 
 ### 🛠️ Bauanleitung
-- [[Bauanleitung|Übersicht]]
+- [[Home-Bauanleitung.de|Übersicht]]
 
-- [[Bauanleitung-Einkaufsliste|Einkaufsliste]]
-- [[Bauanleitung-Projektorwahl|Projektorwahl]]
-  - [[Bauanleitung-Projektorwahl-Noris|Kleine Noris Modellkunde]]
+- [[Home-Bauanleitung-Einkaufsliste.de|Einkaufsliste]]
+- [[Home-Bauanleitung-Projektorwahl.de|Projektorwahl]]
+  - [[Home-Bauanleitung-Projektorwahl-Kleine-Noris-Modellkunde.de|Kleine Noris Modellkunde]]
 
-- [[Bauanleitung-Bildfenster|Bildfenster]]
-- [[Bauanleitung-Objektiv|Objektiv]]
+- [[Home-Bauanleitung-Bildfenster.de|Bildfenster]]
+- [[Home-Bauanleitung-Objektiv.de|Objektiv]]
 
-- [[Bauanleitung-Lichtquelle|Lichtquelle]]
-  - [[Bauanleitung-Lichtquelle-Simpel|Simpel]]
-  - [[Bauanleitung-Lichtquelle-Ulbrichtkugel|Ulbrichtkugel]]
+- [[Home-Bauanleitung-Lichtquelle.de|Lichtquelle]]
+  - [[Home-Bauanleitung-Lichtquelle-Simpel.de|Simpel]]
+  - [[Home-Bauanleitung-Lichtquelle-Ulbrichtkugel.de|Ulbrichtkugel]]
 
-- [[Bauanleitung-Projektorumbau|Projektorumbau]]
-- [[Bauanleitung-Controller-Anschluss-Abgleich|Controller anschließen & abgleichen]]
+- [[Home-Bauanleitung-Projektorumbau.de|Projektorumbau]]
+- [[Home-Bauanleitung-Anschluss-und-Abgleich-des-Controllers.de|Controller anschließen & abgleichen]]
 
 ---
 
 ### 📘 Dokumentation
-- [[Dokumentation|Übersicht]]
+- [[Home-Dokumentation.de|Übersicht]]
 
-- [[Dokumentation-Bedienungsanleitung|Bedienungsanleitung]]
-  - [[Dokumentation-Bedienungsanleitung-Standalone|Scannen auf Festplatte]]
-  - [[Dokumentation-Bedienungsanleitung-Netzwerk|Scannen im Netzwerk-Modus]]
+- [[Home-Dokumentation-Bediedungsanleitung.de|Bedienungsanleitung]]
+  - [[Home-Dokumentation-Bediedungsanleitung-Scannen-auf-Festplatte-%28Standalone%29.de|Scannen auf Festplatte]]
+  - [[Home-Dokumentation-Bediedungsanleitung-Scannen-auf-einen-Computer-%28Netzwerk-Modus%29.de|Scannen im Netzwerk-Modus]]
 
-- [[Dokumentation-Schaltung|Schaltung]]
+- [[Home-Dokumentation-Schaltung.de|Schaltung]]
 
-- [[Dokumentation-Davinci-Resolve|DaVinci Resolve]]
-  - [[Dokumentation-Davinci-Resolve-Import|Import von Scans]]
-  - [[Dokumentation-Davinci-Resolve-Workflow|Empfohlener Workflow]]
-  - [[Dokumentation-Davinci-Resolve-Color-Grading|Farbnegativ & Grading]]
+- [[Home-Dokumentation-Davinci-Resolve.de|DaVinci Resolve]]
+  - [[Home-Dokumentation-Davinci-Resolve-Import-von-Scans.de|Import von Scans]]
+  - [[Home-Dokumentation-Davinci-Resolve-Empfohlener-Workflow.de|Empfohlener Workflow]]
+  - [[Home-Dokumentation-Davinci-Resolve-Farbnegativfilm-und-Color-Grading.de|Farbnegativ & Grading]]
