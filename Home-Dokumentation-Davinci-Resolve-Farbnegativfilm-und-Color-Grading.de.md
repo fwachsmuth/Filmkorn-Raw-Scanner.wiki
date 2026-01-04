@@ -1,1 +1,0 @@
-# Farbnegativfilm und Color Grading

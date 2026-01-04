@@ -22,18 +22,18 @@ Hier zunächst ein grober Überblick. Zu den relevanten Themen gibt es ausführl
 ### Elektronik
 - Als Bildsensor verwende ich die Raspberry Pi HQ Camera. Für ca. 50€ bekommt man einen sehrguten Sony-Sensor mit etwa den Abmessungen eines Super 8 Einzelbildes, der 4K Auflösung bei 12 Bit pro Farbkanal liefert und zudem noch für C-Mount Objektive gedacht ist.  
 - Diese Kamera hägt – naheliegend – an einem Raspberry Pi 4b Einplatinencomputer, der aus den Kamera-Rohdaten prächtige Einzelbilder ohne Informationsverlust macht. 
-- Als Bindeglied all der Technik dient ein [Controller-Board](Home-Dokumentation-Schaltung.de.md) auf Atmega 328P Basis (bekannt als "Arduino"), das neben den benötigten Anschlüssen und Spannungen noch ein paar Steuertasten und Drehknöpfe mitbringt, die wir zum Scanbetrieb brauchen.
+- Als Bindeglied all der Technik dient ein [Controller-Board](Home-Dokumentation-Schaltung.md) auf Atmega 328P Basis (bekannt als "Arduino"), das neben den benötigten Anschlüssen und Spannungen noch ein paar Steuertasten und Drehknöpfe mitbringt, die wir zum Scanbetrieb brauchen.
 - Zur Kontrolle und zum Scharfstellen wird ein kleiner 5" HDMI-Monitor mit Auflösung 840x400 verwendet, was zum kadrieren und scharfstellen mehr als Ausreichend ist. Hier darf natürlich experimentiert werden.
 
 ### Mechanik
-Für den schrittweisen Bildtransport sorgt ein [teilgeschlachteter Projektor](Home-Bauanleitung-Projektorumbau.de.md), der das besser, filmschonender und präziser kann als jede 3D-gedruckte Eigenkonstruktion.  
-Für die Gesamtkonstruktion werden ansonsten nur eine stabile Basisplatte (z.B. 22 mm MDF) und ein paar Schrauben und Kleinteile benötigt. Mehr dazu unter [Endmontage](Home-Bauanleitung-Endmontage.de.md). 
+Für den schrittweisen Bildtransport sorgt ein [teilgeschlachteter Projektor](Home-Bauanleitung-Projektorumbau.md), der das besser, filmschonender und präziser kann als jede 3D-gedruckte Eigenkonstruktion.  
+Für die Gesamtkonstruktion werden ansonsten nur eine stabile Basisplatte (z.B. 22 mm MDF) und ein paar Schrauben und Kleinteile benötigt. Mehr dazu unter [Endmontage](Home-Bauanleitung-Endmontage.md). 
 
 ### Optik
 
 Herzstück des optischen Systems ist ein Vergrößerungsobjektiv. Diese Objektive haben zum Scannen ideale Eigenschaften: Sie sind „auf nah“ (statt auf unendlich) gerechnet, vignettieren wenig und zeichnen ausgeprochen scharf. Zusätzlich benutzen wir das Objektiv für optimale Leistung in Retrostellung, denn anders als im Vergrößerer liegt das Bild liegt ja nur wenige Zentimeter vor der Linse. Zu guter letzt sind sie meist sehr günstig gebraucht zu haben.
 
-Die detaillierte Bauanleitung für das optische System befindet sich unter [Bauanleitung Objektiv](Home-Bauanleitung-Objektiv.de.md).
+Die detaillierte Bauanleitung für das optische System befindet sich unter [Bauanleitung Objektiv](Home-Bauanleitung-Objektiv.md).
 
 ### Licht
 
@@ -41,5 +41,4 @@ Da der Film im Scanbetrieb ja viel langsamer läuft als er es im normalen Projek
 
 Ich empfehle, eine Lichtquelle auf Basis einer guten, weissen Power-LED selber zu bauen — die zu diesem Projekt gehörende Controller-Platine ("Scan Controller") macht es einem leicht, denn sie kann sehr präzis regelbaren Konstantstrom vom 0-5 A bei Spannungen von 1,5-32 V liefern. Gut ist es, wenn die LED einen CRI von 95 hat, mehr schadet keinesfalls. Man muss es hier aber auch nicht esoterisch übertreiben, denn das meiste Filmmaterial profitiert sowieso noch von einer leichten, globalen (also nicht szenenspezifischen) Farbkorrektur als „Basis“.
 
-Ausführliche bebilderte Anleitungen für zwei mögliche (und von mir umgesetzte Lösungen) finden sich unter [Die Lichtquelle](Home-Bauanleitung-Lichtquelle.de.md).
-
+Ausführliche bebilderte Anleitungen für zwei mögliche (und von mir umgesetzte Lösungen) finden sich unter [Die Lichtquelle](Home-Bauanleitung-Lichtquelle.md).
