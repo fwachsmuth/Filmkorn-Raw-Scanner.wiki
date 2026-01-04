@@ -1,6 +1,4 @@
-# Zielvorgabe
-
-## Ein 12-Bit 4K Filmscanner für ca. 350€
+# Ein 12-Bit 4K Filmscanner für ca. 350€
 
 Noch ein DIY-Filmscanner?  
 Schon, aber dieser ist anders: Der Filmkorn Raw-Scanner ist ein Open Source Projekt, das die Digitalisierung von Schmalfilmen in atemberaubender Qualität zu einem sehr niedrigen Preis ermöglicht. Dieses Projekt wurde bereits 2020 aus einer Wette im deutschen [Filmvorführerforum](https://www.filmvorfuehrer.de/topic/31851-challenge-framescanner-f%C3%BCr-350%E2%82%AC-bauen/) resultierend geboren, nachdem der unsägliche, aber ähnlich bepreiste „Wolverine“ Filmscanner aus China (aka Somikon, aka Winait, aka Kodak, aka Hammacher-Schlemmer) sich als unrettbare, filmzerkratzende Katastrophe herausstellte: Ist es überhaupt möglich, für weniger als 350€ einen wirklich hochqualitativen Scanner zu bauen?
