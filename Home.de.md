@@ -1,6 +1,6 @@
 # Startseite
 
-## Inhlatsverzeichnis
+## Inhaltsverzeichnis
 - [Zielvorgabe](Home-Zielvorgabe.de)
 - [Beispiele](Home-Beispiele.de)
 - [Konzept](Home-Konzept.de)
@@ -15,11 +15,12 @@
     - [Simpel](Home-Bauanleitung-Lichtquelle-Simpel.de)
     - [Ulbrichtkugel](Home-Bauanleitung-Lichtquelle-Ulbrichtkugel.de)
   - [Projektorumbau](Home-Bauanleitung-Projektorumbau.de)
+  - [Endmontage](Home-Bauanleitung-Endmontage.de.md)
   - [Anschluss und Abgleich des Controllers](Home-Bauanleitung-Anschluss-und-Abgleich-des-Controllers.de)
 - [Dokumentation](Home-Dokumentation.de)
-  - [Bediedungsanleitung](Home-Dokumentation-Bediedungsanleitung.de)
-    - [Scannen auf Festplatte (Standalone)](Home-Dokumentation-Bediedungsanleitung-Scannen-auf-Festplatte-%28Standalone%29.de)
-    - [Scannen auf einen Computer (Netzwerk-Modus)](Home-Dokumentation-Bediedungsanleitung-Scannen-auf-einen-Computer-%28Netzwerk-Modus%29.de)
+  - [Bedienungsanleitung](Home-Dokumentation-Bedienungsanleitung.de)
+    - [Scannen auf Festplatte (Standalone)](Home-Dokumentation-Bedienungsanleitung-Scannen-auf-Festplatte-%28Standalone%29.de)
+    - [Scannen auf einen Computer (Netzwerk-Modus)](Home-Dokumentation-Bedienungsanleitung-Scannen-auf-einen-Computer-%28Netzwerk-Modus%29.de)
   - [Schaltung](Home-Dokumentation-Schaltung.de)
   - [Davinci Resolve](Home-Dokumentation-Davinci-Resolve.de)
     - [Import von Scans](Home-Dokumentation-Davinci-Resolve-Import-von-Scans.de)

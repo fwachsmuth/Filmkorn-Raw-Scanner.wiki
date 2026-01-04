@@ -1,5 +1,11 @@
 # Die Lichtquelle
 
+Ich selbst habe es bei meiner ersten Lichtquelle ein wenig übertrieben, der Forschungstrieb war stark. Ich habe hier einen Tischtennisball mit einer aus Bariumsulfat und Polyvinylalkohol angerührten Firnis von innen benetzt und daraus eine Miniatur-Ulbrichtkugel gebaut. Der größte Vorteil einer solchen Mischkammer ist absolut ungerichtetes Licht an der Austrittspupille, wodurch Kratzer, Staub und Laufstreifen deutlich unsichtbarer werden. Allerdings haben ein paar kürzlich ausgeführte Versuche mit einer einfachen PTFE-Scheibe als Diffusor ebenfalls hervoragende Ergebnisse gebracht. Andere wiederum bevorzugen punktförmige Lichtquellen für den Callier-Effekt (erhöhte Kantenschärfe) und entfernen Kratzer ggf. nachträglich digital. Hier ist viel Platz für Experimente!
+
+Eine ausführliche bebilderte Anleitung meines Pingpong-Lichts befindet sich hier (Link folgt).
+
+## Power-LED mit PTFE-Diffusor
+
 Die hier beschriebene Lichtquelle ist sehr einfach aufzubauen, ist preiswert, kommt ohne aktive Kühlung aus und steht qualitativ der von mir zuvor (sehr aufwendig) gebauten Ulbrichtkugel offenbar in nichts nach. Genaue Vergleichstests, die zeigen ob die Ulbrichtkugel nicht doch noch etwas besser Kratzer und Laufstreifen kaschiert, stehen noch aus. Die hier verwendete COB-LED ist eine [Cree CXB1304-0000-000C0ZB2L5A](https://www.mouser.de/ProductDetail/941-CXB1304C0ZB2L5A) in der 9V Version. Diese LED hat einen hervorragenden CRI, ein sehr gleichmässiges Spektrum und einen sehr hohen Wirkungsgrad, verheizt also relativ wenig. Dabei ist sie auch noch preiswert.
 
 ![Abbildung](https://i0.wp.com/www.filmkorn.org/wp-content/uploads/2024/02/Lampe.jpg?resize=696%2C522&ssl=1)

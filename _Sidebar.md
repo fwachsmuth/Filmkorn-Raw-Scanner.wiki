@@ -43,9 +43,9 @@
 ### 📘 Dokumentation
 - [[Home-Dokumentation.de|Übersicht]]
 
-- [[Home-Dokumentation-Bediedungsanleitung.de|Bedienungsanleitung]]
-  - [[Home-Dokumentation-Bediedungsanleitung-Scannen-auf-Festplatte-%28Standalone%29.de|Scannen auf Festplatte]]
-  - [[Home-Dokumentation-Bediedungsanleitung-Scannen-auf-einen-Computer-%28Netzwerk-Modus%29.de|Scannen im Netzwerk-Modus]]
+- [[Home-Dokumentation-Bedienungsanleitung.de|Bedienungsanleitung]]
+  - [[Home-Dokumentation-Bedienungsanleitung-Scannen-auf-Festplatte-%28Standalone%29.de|Scannen auf Festplatte]]
+  - [[Home-Dokumentation-Bedienungsanleitung-Scannen-auf-einen-Computer-%28Netzwerk-Modus%29.de|Scannen im Netzwerk-Modus]]
 
 - [[Home-Dokumentation-Schaltung.de|Schaltung]]
 
