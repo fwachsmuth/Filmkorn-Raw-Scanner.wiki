@@ -1,4 +1,4 @@
 🌍 **Language / Sprache**
 
-- 🇬🇧 [[Home.en]]
+- 🇬🇧 [[English]([Home.en])]
 - 🇩🇪 [[Home.de]]
