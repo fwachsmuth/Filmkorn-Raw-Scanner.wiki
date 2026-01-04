@@ -1,3 +1,4 @@
-Welcome to the Filmkorn-Raw-Scanner wiki!
+🌍 **Language / Sprache**
 
-Foo!
+- 🇬🇧 [[Home.en]]
+- 🇩🇪 [[Home.de]]
