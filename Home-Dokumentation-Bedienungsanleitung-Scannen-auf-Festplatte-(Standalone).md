@@ -1,1 +1,0 @@
-# Scannen auf Festplatte (Standalone)

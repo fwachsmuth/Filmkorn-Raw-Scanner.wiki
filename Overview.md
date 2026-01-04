@@ -1,4 +1,6 @@
-# Ein 12-Bit 4K Filmscanner für ca. 350€
+# Overview
+
+## Ein 12-Bit 4K Filmscanner für ca. 350€
 
 Noch ein DIY-Filmscanner?  
 Schon, aber dieser ist anders: Der Filmkorn Raw-Scanner ist ein Open Source Projekt, das die Digitalisierung von Schmalfilmen in atemberaubender Qualität zu einem sehr niedrigen Preis ermöglicht. Dieses Projekt wurde bereits 2020 aus einer Wette im deutschen [Filmvorführerforum](https://www.filmvorfuehrer.de/topic/31851-challenge-framescanner-f%C3%BCr-350%E2%82%AC-bauen/) resultierend geboren, nachdem der unsägliche, aber ähnlich bepreiste „Wolverine“ Filmscanner aus China (aka Somikon, aka Winait, aka Kodak, aka Hammacher-Schlemmer) sich als unrettbare, filmzerkratzende Katastrophe herausstellte: Ist es überhaupt möglich, für weniger als 350€ einen wirklich hochqualitativen Scanner zu bauen?
@@ -42,3 +44,48 @@ Da der Film im Scanbetrieb ja viel langsamer läuft als er es im normalen Projek
 Ich empfehle, eine Lichtquelle auf Basis einer guten, weissen Power-LED selber zu bauen — die zu diesem Projekt gehörende Controller-Platine ("Scan Controller") macht es einem leicht, denn sie kann sehr präzis regelbaren Konstantstrom vom 0-5 A bei Spannungen von 1,5-32 V liefern. Gut ist es, wenn die LED einen CRI von 95 hat, mehr schadet keinesfalls. Man muss es hier aber auch nicht esoterisch übertreiben, denn das meiste Filmmaterial profitiert sowieso noch von einer leichten, globalen (also nicht szenenspezifischen) Farbkorrektur als „Basis“.
 
 Ausführliche bebilderte Anleitungen für zwei mögliche (und von mir umgesetzte Lösungen) finden sich unter [Die Lichtquelle](Home-Bauanleitung-Lichtquelle.md).
+
+## Beispiele
+
+## Einzelbilder
+
+![JPEG mit Automatik](https://i0.wp.com/www.filmkorn.org/wp-content/uploads/2024/02/Briana-JPG.jpeg?resize=696%2C494&ssl=1)
+*JPEG mit Automatik: Lichter/Schatten clippen, Farben stimmen nicht.*
+
+![RAW aus der Kamera](https://i0.wp.com/www.filmkorn.org/wp-content/uploads/2024/02/Briana-DNG.jpeg?resize=696%2C494&ssl=1)
+*Gleiche Szene als RAW: Details in Lichtern und Schatten, natürlichere Hauttöne.*
+
+![Komplett roter Lehrfilm](https://i0.wp.com/www.filmkorn.org/wp-content/uploads/2024/02/vorher.jpg?resize=696%2C520&ssl=1)
+*Unkorrigiertes Einzelbild aus einem komplett roten Lehrfilm.*
+
+![Korrigierter Blaukanal](https://i0.wp.com/www.filmkorn.org/wp-content/uploads/2024/02/nachher.jpg?resize=696%2C515&ssl=1)
+*Blaukanal verbogen, keine erfundenen Details: alles stammt aus dem RAW-Scan.*
+
+![Farbnegativ unkonvertiert](https://i0.wp.com/www.filmkorn.org/wp-content/uploads/2024/02/negative-plain.jpg?resize=696%2C522&ssl=1)
+*Farbnegative sind maskiert und flach graduiert.*
+
+![Farbnegativ konvertiert](https://i0.wp.com/www.filmkorn.org/wp-content/uploads/2024/02/negative-converted.jpg?resize=696%2C522&ssl=1)
+*RAW-Scan liefert genug Dynamik für natürliche Farben ohne Banding.*
+
+## Konzept
+
+Der maßgeblichste Unterschied dieses Scanners zu wohl nahezu allen anderen Scannern ist, dass er unkomprimierte Videodateien **mit 12 Bit Auflösung** pro Farbkanal liefert, und das in 4K. Kurz gesagt: Das ist das *vierfache* dessen, was eine ProRes 422 Datei an dynamischer Auflösung (nicht Pixelauflösung) speichern kann. Das bringt so einige erhebliche Vorteile:
+
+- Der Scanner kann völlig unbeaufsichtigt scannen, sämtliche eventuellen Korrekturen von Belichtung oder Farben sind frei von jeglichen Qualitätseinbußen im Nachgang machbar
+- Auch Farbnegativfilm kann in hervorragender Qualität und mit fantastischen Farben digitalisiert werden
+- Durch den Entfall jeglicher scanner- bzw. kameraseitigen Nachbearbeitung oder automatischer „Verbesserungen“ bleibt der Filmlook uneingeschränkt erhalten
+- Es können beliebige Bildraten erzeugt werden, ohne das Einzelbilder verdoppelt, gemischt oder neuberechnet werden. Ein 18 B/s Film bleibt auch digital ein 18 B/s Film und läuft in korrekter Geschwindigkeit
+
+Alle Komponenten des Scanners (Datenformate, Hardware, Software) sind zudem quell-offen („Open Source“) und damit frei verfügbar und dokumentiert.
+
+## Hardware
+
+Zum Abtasten wird der sehr populäre Sony 1/2.3″ CMOS-Sensor IMX477 aus der *Exmor RS* Familie verwendet. Er ist sehr rauscharm und hat mit ca. 11 mm annähernd die gleiche Bilddiagonale wie ein Super 8 Film. Als „Raspberry Pi High Quality Camera“ kostet dieser Sensor zudem nur knapp 60€. Ein passender Raspberry Pi Mini-Computer macht den Sensor zusammen mit einem Vergrößerungsobjektiv zur maßgeschneidert steuerbaren Abtasteinheit und Datenpumpe.
+
+Für den Filmtransport wird einfach ein solider, guter Projektor verwendet. Der transportiert Film nämlich besser, präziser und schonender als alles Selbstgebaute. Es wird auch kein Schrittmotor verbaut, denn ein Projektor hat in der Regel bereits einen kräftigen und geeigneten Motor.
+
+Es wurde viel Wert auf Flexibilität und idealen Betrieb verschiedener möglicher Lichtquellen gelegt. Ich verwende zur Zeit eine 9 Watt LED mit CRI 98, die über einen zur Ulbrichtkugel umgebauten Tischtennisball ideal diffuses Licht erzeugt, um Kratzer, Staub und Laufstreifen verschwinden zu lassen.
+
+Die Kamera braucht ca. 0,45 Sekunden pro Einzelbild, und ein Einzelbild ist knapp 20 MB groß, es entstehen also jede Sekunde gut 40 MB an rohen Bilddaten. Der Scanner schickt diese erheblichen Datenmengen (ca. 75 GB pro 15 m Super 8-Film) idealerweise über das LAN direkt zu einem „richtigen“ Computer, wo sie „live“, also schon während des Scannens, in ein CinemaDNG-Projekt gewandelt werden. Dieses kann direkt und ohne weitere Konvertierungen in z.B. Davinci Resolve geöffnet werden. Ein Scannen direkt auf eine Festplatte oder SSD (ohne Computer) ist aber ebenfalls möglich. Die Wandlung in lesbares CinemaDNG erfolgt dann in einem separaten Schritt.
+
+Bindeglied zwischen dem Benutzer, dem Kamera-Modul, dem Projektor, der Lichtquelle, ggf. einem Kontrollmonitor und dem empfangenden Computer ist eine eigens entwickelte Controller-Platine nebst Software. Auch diese ist frei erhältlich und kann und soll beliebig erweitert, verbessert und verändert werden. Eine fertig bestückte, programmierte und einsatzbereite Controller-Platine biete ich als Kleinserie für interessierte an.
