@@ -17,4 +17,4 @@
 - [6. Ulbrichtkugel](6.-Ulbrichtkugel)
 
 ## Shop
-**[Get the PCB & Parts here!](https://lectronz.com/products/5FNA063-m0JR6kF52z9EEACQ-U1-sTTKiaKxQ6Nw/preview)**
+- **[🛒 Get the PCB & Parts here!](https://lectronz.com/products/5FNA063-m0JR6kF52z9EEACQ-U1-sTTKiaKxQ6Nw/preview)**
