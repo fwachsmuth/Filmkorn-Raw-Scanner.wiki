@@ -1,4 +1,6 @@
-[![Watch on YouTube](https://img.youtube.com/vi/_LFE7quf9N0/0.jpg)](https://www.youtube.com/watch?v=_LFE7quf9N0)
+[![Filmkorn Raw Scanner – demo video](https://img.youtube.com/vi/_LFE7quf9N0/0.jpg)](https://www.youtube.com/watch?v=_LFE7quf9N0)
+
+*Video: Filmkorn Raw‑Scanner overview*
 
 ## English
 - [1. Overview](1.-Overview-EN)
