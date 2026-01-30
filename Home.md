@@ -1,3 +1,11 @@
+<iframe width="560" height="315"
+  src="https://www.youtube.com/embed/_LFE7quf9N0"
+  title="YouTube video player"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  allowfullscreen>
+</iframe>
+
 ## English
 - [1. Overview](1.-Overview-EN)
 - [2. Assembly Guide](2.-Assembly-Guide-EN)
