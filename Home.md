@@ -9,6 +9,7 @@
 - [4. DaVinci Resolve](4.-DaVinci-Resolve-EN)
 - [5. Circuit Description](5.-Circuit-Description-EN)
 - [6. Integrating Sphere](6.-Integrating-Sphere-EN)
+- [7. Universal Motor (old type)](7.-Universal-Motor-EN)
 
 ## Deutsch
 - [1. Überblick](1.-Überblick)
@@ -17,3 +18,4 @@
 - [4. DaVinci Resolve](4.-Davinci-Resolve)
 - [5. Schaltungsbeschreibung](5.-Schaltungsbeschreibung)
 - [6. Ulbrichtkugel](6.-Ulbrichtkugel)
+- [7. Reihenschlussmotor (Noris, Typ alt)](7.-Reihenschlussmotor)
