@@ -6,6 +6,7 @@
 - [4. DaVinci Resolve](4.-DaVinci-Resolve-EN)
 - [5. Circuit Description](5.-Circuit-Description-EN)
 - [6. Integrating Sphere](6.-Integrating-Sphere-EN)
+- [7. Universal Motor (old type)](7.-Universal-Motor-EN)
 
 ## Deutsch
 - [Start](Home)
@@ -15,6 +16,7 @@
 - [4. DaVinci Resolve](4.-Davinci-Resolve)
 - [5. Schaltungsbeschreibung](5.-Schaltungsbeschreibung)
 - [6. Ulbrichtkugel](6.-Ulbrichtkugel)
+- [7. Reihenschlussmotor (Noris, Typ alt)](7.-Reihenschlussmotor)
 
 ## Shop 🛒
 - **[Get the PCB & Parts here!](https://lectronz.com/products/5FNA063-m0JR6kF52z9EEACQ-U1-sTTKiaKxQ6Nw/preview)**
