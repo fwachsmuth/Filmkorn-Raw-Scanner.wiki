@@ -19,4 +19,4 @@
 - [7. Reihenschlussmotor (Noris, Typ alt)](7.-Reihenschlussmotor)
 
 ## Shop 🛒
-- **[Get the PCB & Parts here!](https://lectronz.com/products/5FNA063-m0JR6kF52z9EEACQ-U1-sTTKiaKxQ6Nw/preview)**
+- **[Get the PCB & Parts here!](https://lectronz.com/products/filmkorn-scanner-controller-board)**
