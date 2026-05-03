@@ -2,6 +2,11 @@
 
 *Video: Filmkorn Raw‑Scanner overview*
 
+## Web Store
+[Get the DIY Kit and many other parts here!](https://lectronz.com/products/filmkorn-scanner-controller-board)
+
+**Special offer: Send me detailed photos and text about converting another, not yet listed projector for publication on this page, and I’ll refund the cost of the Scan‑Controller PCB on request!**
+
 ## English
 - [1. Overview](1.-Overview-EN)
 - [2. Assembly Guide](2.-Assembly-Guide-EN)
