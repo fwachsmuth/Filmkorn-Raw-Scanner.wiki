@@ -7,6 +7,7 @@
 - [5. Circuit Description](5.-Circuit-Description-EN)
 - [6. Integrating Sphere](6.-Integrating-Sphere-EN)
 - [7. Universal Motor (old type)](7.-Universal-Motor-EN)
+- [8. Bauer P8](8.-Bauer-P8-EN)
 
 ## Deutsch
 - [Start](Home)
@@ -17,6 +18,7 @@
 - [5. Schaltungsbeschreibung](5.-Schaltungsbeschreibung)
 - [6. Ulbrichtkugel](6.-Ulbrichtkugel)
 - [7. Reihenschlussmotor (Noris, Typ alt)](7.-Reihenschlussmotor)
+- [8. Bauer P8](8.-Bauer-P8)
 
 ## Shop 🛒
 - **[Get the PCB & Parts here!](https://lectronz.com/products/filmkorn-scanner-controller-board)**
