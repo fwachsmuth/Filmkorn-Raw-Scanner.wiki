@@ -1,4 +1,4 @@
-**Language:** Deutsch | [English](8.-Bauer-P8-EN)
+**Language:** Deutsch | [English](Howto-Bauer-P8-EN)
 
 ## Bauer P8
 

@@ -16,6 +16,9 @@
 - [6. Integrating Sphere](6.-Integrating-Sphere-EN)
 - [7. Universal Motor (old type)](7.-Universal-Motor-EN)
 
+### Projector Howtos
+- [Bauer P8](Howto-Bauer-P8-EN)
+
 ## Deutsch
 - [1. Überblick](1.-Überblick)
 - [2. Bauanleitung](2.-Bauanleitung)
@@ -24,3 +27,6 @@
 - [5. Schaltungsbeschreibung](5.-Schaltungsbeschreibung)
 - [6. Ulbrichtkugel](6.-Ulbrichtkugel)
 - [7. Reihenschlussmotor (Noris, Typ alt)](7.-Reihenschlussmotor)
+
+### Projektor-Howtos
+- [Bauer P8](Howto-Bauer-P8)

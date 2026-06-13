@@ -1,4 +1,4 @@
-**Language:** [Deutsch](8.-Bauer-P8) | English
+**Language:** [Deutsch](Howto-Bauer-P8) | English
 
 ## Bauer P8
 
@@ -141,8 +141,8 @@ Here is a connection table:
 | **End +** (Vcc) | pull-up resistor (see above) |
 | Fan - | *unused* |
 | Fan + | *unused* |
-| **Lamp - -** | LED - |
-| **Lamp + +** | LED + |
+| **Lamp -** | LED - |
+| **Lamp +** | LED + |
 | **Motor -** | orange wire from the motor |
 | **Motor +** | gray wire from the motor |
 | **<36V in** (polarity does not matter) | +V switching power supply |
