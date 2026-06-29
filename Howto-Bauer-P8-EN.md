@@ -108,7 +108,7 @@ To continue using it, follow the two black cables (routed in a sleeve) that, vie
 *To connect the film-end sensor (coming from the right) to the controller board (three-wire cable going off to the left), it must be connected to ground (GND) and to the middle wire of the "Film End" terminal.*
 
 ![alt text](images/HowTos/Bauer-P8-23a.jpg)
-*It is best to solder a resistor between the middle wire and "+" as a pull-up (any value between 4k7 and 47k ohms is fine here; this one is 10k).*
+*It is required to solder a resistor between the middle wire and "+" as a pull-up (any value between 4k7 and 47k ohms is fine here; this one is 10k).*
 
 ![alt text](images/HowTos/Bauer-P8-23b.jpg)
 *Heat-shrink tubing or insulating tape protects the solder joints from accidental contacts.*

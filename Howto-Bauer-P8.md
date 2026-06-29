@@ -108,7 +108,7 @@ Um ihn weiterzuverwenden, verfolgt man die beiden (in einem Schlauch geführten)
 *Um den Film-Ende-Sensor (von rechts kommend) an der Steuerplatine anzuschließen (Dreifach-Kabel nach links abgehend), muss er an Masse (GND) und die mittlere Leitung der "Film End"-Anschlussklemme angeschlossen werden.*
 
 ![alt text](images/HowTos/Bauer-P8-23a.jpg)
-*Zwischen die mittlere Leitung und "+" wird am besten noch ein Widerstand als Pull-up eingelötet (jeder Wert zwischen 4k7 und 47k Ohm ist hier recht, hier sind es 10k)*
+*Zwischen die mittlere Leitung und "+" wird noch ein Widerstand als Pull-up eingelötet (jeder Wert zwischen 4k7 und 47k Ohm ist hier recht, hier sind es 10k)*
 
 ![alt text](images/HowTos/Bauer-P8-23b.jpg)
 *Mit Schrumpfschlauch oder Isolierband schützt man die Lötstellen vor ungewollten Kontakten*
