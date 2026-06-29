@@ -154,3 +154,13 @@ I simply routed the cable bundle out through one of the potentiometer cutouts:
 
 With little labels attached, it is much harder to get things mixed up:
 ![alt text](images/HowTos/Bauer-P8-Labels.jpg)
+
+### Lens mount
+
+Mounting the enlarger lens is usually very simple on 16 mm projectors, because the common tube diameter is 42.5 mm (or, more precisely, 42.4 mm). This tube diameter is available off the shelf as "1 1/4 inch" tubing. Searching eBay for "42.4 round tube" brings up various suppliers. I ordered a 2 mm thick stainless steel tube, 90 mm long, for a few euros and glued the lens cap of my enlarger lens onto it, centered carefully. That fits exactly. If the tube has a little too much play in the lens mount, a strip of adhesive tape helps to gently increase the diameter. It is useful to paint the inside of this tube with matte black spray paint to prevent reflections.
+
+Alternatively, there is also a [printable sleeve in the repository](https://github.com/fwachsmuth/Filmkorn-Raw-Scanner/blob/master/3D-printable%20Parts/Bauer%20P8%20to%20M40.5.stl), which can be screwed directly into the 40.5 mm filter holder of an enlarger lens if printed precisely enough.
+
+With 38-39 mm C-mount extension rings, the frame opening is captured with some margin. The whole assembly is then very stable without any additional support, simply pushed into the front of the Bauer.
+
+![alt text](images/HowTos/Bauer-P8-Optics.jpg)

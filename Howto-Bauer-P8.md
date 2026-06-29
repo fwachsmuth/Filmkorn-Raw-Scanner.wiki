@@ -154,3 +154,13 @@ Ich habe den Kabelstrang einfach über eine der Poti-Aussparungen nach draußen 
 
 Mit Schildchen versehen kommt man sicher nicht mehr durcheinander:
 ![alt text](images/HowTos/Bauer-P8-Labels.jpg)
+
+### Objektiv-Halterung
+
+Das Anbringen des Vergrößerungsobjektivs ist bei 16-mm-Projektoren meist sehr einfach, da der gängige Tubus-Durchmesser 42,5 mm (oder genauer gesagt 42,4 mm) beträgt. Diesen Rohrdurchmesser gibt es als "1 1/4 Zoll" fertig von der Stange. Sucht man bei eBay nach "42,4 Rundrohr", findet man diverse Anbieter. Ich habe mir für wenige Euro ein 2 mm dickes Edelstahlrohr in 90 mm Länge bestellt und dort die Objektivkappe meines Vergrößerungsobjektivs zentriert aufgeklebt. Das passt dann genau. Hat das Rohr in der Objektivhalterung etwas zu viel Spiel, hilft ein Streifen Tesafilm zum vorsichtigen Erhöhen des Durchmessers. Zweckmäßig ist es, dieses Rohr von innen mit mattschwarzer Sprühfarbe zu lackieren, damit es keine Reflexionen gibt.
+
+Alternativ findet sich [im Repository](https://github.com/fwachsmuth/Filmkorn-Raw-Scanner/blob/master/3D-printable%20Parts/Bauer%20P8%20to%20M40.5.stl) auch eine druckbare Hülse, die sich (entsprechend präzise gedruckt) auch direkt in den 40,5-mm-Filterhalter eines Vergrößerungsobjektivs einschrauben lässt.
+
+Mit 38-39 mm C-Mount-Zwischenringen erfasst man das Bildfenster "mit Luft". Das Ganze hält dann sehr stabil ohne weitere Unterstützung, direkt vorne in den Bauer geschoben.
+
+![alt text](images/HowTos/Bauer-P8-Optics.jpg)
